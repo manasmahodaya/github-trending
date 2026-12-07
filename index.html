@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New GitHub repos by stars</title>
+  <meta name="description" content="Newest public GitHub repositories ranked by stars, refreshed daily from the official GitHub API.">
+  <style>
+    :root { --paper:#f1f4f2; --surface:#fff; --ink:#17212b; --muted:#5a6772; --rule:#d4dbd9; --accent:#0b6e69; --serif: Charter, "Bitstream Charter", Georgia, serif; --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin:0; font:16px/1.5 var(--sans); color:var(--ink); background:var(--paper); }
+    a { color:var(--accent); }
+    header { padding:2rem 2rem 1rem; border-bottom:2px solid var(--ink); max-width:60rem; margin:0 auto; }
+    h1 { font:600 2rem/1.15 var(--serif); margin:0 0 0.4rem; }
+    .deck { margin:0; color:var(--muted); }
+    main { max-width:60rem; margin:0 auto; padding:1rem 2rem 3rem; }
+    .tabs { display:flex; gap:0.5rem; margin:1rem 0; }
+    .tabs button { font:inherit; padding:0.4rem 0.9rem; border:1px solid var(--ink); background:var(--surface); color:var(--ink); border-radius:3px; cursor:pointer; }
+    .tabs button[aria-pressed="true"] { background:var(--ink); color:var(--surface); }
+    ol { list-style:none; margin:0; padding:0; }
+    li { padding:1rem 0; border-bottom:1px solid var(--rule); display:grid; grid-template-columns:minmax(0,1fr) auto; gap:0.25rem 1rem; }
+    .name { font:600 1.1rem var(--serif); overflow-wrap:anywhere; }
+    .desc { margin:0.15rem 0 0; color:var(--muted); font-size:0.95rem; }
+    .meta { color:var(--muted); font-size:0.85rem; margin-top:0.35rem; }
+    .stars { font:600 1.4rem var(--serif); color:var(--accent); text-align:right; font-variant-numeric:tabular-nums; }
+    .stars small { display:block; font:0.8rem var(--sans); color:var(--muted); }
+    .note, footer { color:var(--muted); font-size:0.9rem; }
+    footer { max-width:60rem; margin:0 auto; padding:0 2rem 2rem; }
+    .error { color:#9b2c2c; }
+    @media (max-width:600px) { header, main, footer { padding-left:1rem; padding-right:1rem; } li { grid-template-columns:1fr; } .stars { text-align:left; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>New GitHub repos by stars</h1>
+    <p class="deck">Public repositories created recently, ranked by stars. Refreshed daily from GitHub's official API.</p>
+  </header>
+  <main>
+    <div class="tabs" role="group" aria-label="Time window">
+      <button type="button" data-window="7" aria-pressed="true">Last 7 days</button>
+      <button type="button" data-window="30" aria-pressed="false">Last 30 days</button>
+    </div>
+    <p id="updated" class="note"></p>
+    <ol id="list"></ol>
+    <p id="error" class="error" role="alert"></p>
+  </main>
+  <footer>
+    <p>This is not GitHub's Trending list. For the official list, see <a href="https://github.com/trending">github.com/trending</a>. Repositories are ranked by stars among those created in the window.</p>
+  </footer>
+  <script>
+    const fmt = (n) => Number(n).toLocaleString();
+    const shortDate = (s) => new Date(s).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
+    let data = null;
+
+    function render(windowKey) {
+      const list = document.getElementById('list');
+      list.replaceChildren();
+      const repos = data.windows[windowKey] || [];
+      if (!repos.length) {
+        list.append(Object.assign(document.createElement('li'), { textContent: 'No repositories in this window.' }));
+        return;
+      }
+      repos.forEach((r) => {
+        const left = document.createElement('div');
+        const a = Object.assign(document.createElement('a'), { href: r.url, target: '_blank', rel: 'noopener noreferrer', className: 'name', textContent: r.name });
+        const d = Object.assign(document.createElement('p'), { className: 'desc', textContent: r.description });
+        const m = Object.assign(document.createElement('p'), { className: 'meta', textContent: [r.language, `created ${shortDate(r.created)}`, `${fmt(r.forks)} forks`, ...r.topics].filter(Boolean).join(' · ') });
+        left.append(a, d, m);
+        const s = document.createElement('div');
+        s.className = 'stars';
+        s.append(fmt(r.stars), Object.assign(document.createElement('small'), { textContent: 'stars' }));
+        const li = document.createElement('li');
+        li.append(left, s);
+        list.append(li);
+      });
+    }
+
+    document.querySelectorAll('[data-window]').forEach((btn) => btn.addEventListener('click', () => {
+      document.querySelectorAll('[data-window]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+      render(btn.dataset.window);
+    }));
+
+    fetch('data.json', { cache: 'no-store' })
+      .then((r) => { if (!r.ok) throw new Error('data.json not found'); return r.json(); })
+      .then((json) => {
+        data = json;
+        document.getElementById('updated').textContent = `Updated ${new Date(json.generatedAt).toLocaleString()}`;
+        render('7');
+      })
+      .catch((e) => { document.getElementById('error').textContent = `Could not load the list: ${e.message}`; });
+  </script>
+</body>
+</html>
