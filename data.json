@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:12:01.231Z",
+  "generatedAt": "2026-12-31T14:24:22.381Z",
   "method": "Repositories created in the window, ranked by stars, from the official GitHub Search API. Not the github.com/trending list.",
   "windows": {
     "7": [
@@ -8,8 +8,8 @@
         "url": "https://github.com/fursonek/smooth",
         "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
         "language": "Rust",
-        "stars": 12854,
-        "forks": 1408,
+        "stars": 13948,
+        "forks": 1506,
         "created": "2026-12-24T22:29:12Z",
         "topics": []
       },
@@ -18,8 +18,8 @@
         "url": "https://github.com/yetone/alma",
         "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "language": "Go",
-        "stars": 8215,
-        "forks": 1311,
+        "stars": 8424,
+        "forks": 1365,
         "created": "2026-12-24T12:09:19Z",
         "topics": []
       },
@@ -28,8 +28,8 @@
         "url": "https://github.com/anomalyco/bloodshot",
         "description": "A code-first film studio written in Blood",
         "language": "C",
-        "stars": 7376,
-        "forks": 432,
+        "stars": 8158,
+        "forks": 498,
         "created": "2026-12-25T22:13:37Z",
         "topics": []
       },
@@ -38,8 +38,8 @@
         "url": "https://github.com/context-dot-dev/blood-browser",
         "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
         "language": "JavaScript",
-        "stars": 5281,
-        "forks": 404,
+        "stars": 5763,
+        "forks": 457,
         "created": "2026-12-25T22:36:33Z",
         "topics": [
           "automation",
@@ -50,28 +50,12 @@
         ]
       },
       {
-        "name": "LiteLoaderCC/LiteloaderCC",
-        "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-        "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-        "language": "JavaScript",
-        "stars": 3290,
-        "forks": 318,
-        "created": "2026-12-23T04:35:10Z",
-        "topics": [
-          "anthropic",
-          "anthropic-claude",
-          "claude",
-          "claude-code",
-          "network"
-        ]
-      },
-      {
         "name": "zhinea/tinydroid",
         "url": "https://github.com/zhinea/tinydroid",
         "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
         "language": "Rust",
-        "stars": 3270,
-        "forks": 374,
+        "stars": 4166,
+        "forks": 466,
         "created": "2026-12-28T04:20:34Z",
         "topics": [
           "adb",
@@ -86,8 +70,8 @@
         "url": "https://github.com/everettjf/PocketNT",
         "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
         "language": "C++",
-        "stars": 2999,
-        "forks": 189,
+        "stars": 3961,
+        "forks": 264,
         "created": "2026-12-26T01:02:34Z",
         "topics": [
           "android",
@@ -98,13 +82,49 @@
         ]
       },
       {
+        "name": "DeadInternetStudios/wet-pixels",
+        "url": "https://github.com/DeadInternetStudios/wet-pixels",
+        "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+        "language": "Python",
+        "stars": 3424,
+        "forks": 216,
+        "created": "2026-12-30T17:21:59Z",
+        "topics": [
+          "2d-graphics",
+          "agent-skills",
+          "ai-agents",
+          "aseprite",
+          "claude-code"
+        ]
+      },
+      {
         "name": "NarYuki/Droidmony",
         "url": "https://github.com/NarYuki/Droidmony",
         "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
         "language": "Kotlin",
-        "stars": 2336,
-        "forks": 214,
+        "stars": 3112,
+        "forks": 293,
         "created": "2026-12-28T08:05:24Z",
+        "topics": []
+      },
+      {
+        "name": "constantterm/gln",
+        "url": "https://github.com/constantterm/gln",
+        "description": "",
+        "language": "Lean",
+        "stars": 2794,
+        "forks": 577,
+        "created": "2026-12-29T06:10:22Z",
+        "topics": []
+      },
+      {
+        "name": "rysana-os/ftlc",
+        "url": "https://github.com/rysana-os/ftlc",
+        "description": "FTLC is a C and C++ compiler",
+        "language": "C++",
+        "stars": 2230,
+        "forks": 151,
+        "created": "2026-12-25T16:00:50Z",
         "topics": []
       },
       {
@@ -112,8 +132,8 @@
         "url": "https://github.com/andrew-babo/gflow4ai",
         "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
         "language": "TypeScript",
-        "stars": 2134,
-        "forks": 57,
+        "stars": 2149,
+        "forks": 64,
         "created": "2026-12-29T09:47:29Z",
         "topics": [
           "ai-agents",
@@ -124,31 +144,11 @@
         ]
       },
       {
-        "name": "rysana-os/ftlc",
-        "url": "https://github.com/rysana-os/ftlc",
-        "description": "FTLC is a C and C++ compiler",
-        "language": "C++",
-        "stars": 2115,
-        "forks": 134,
-        "created": "2026-12-25T16:00:50Z",
-        "topics": []
-      },
-      {
-        "name": "constantterm/gln",
-        "url": "https://github.com/constantterm/gln",
-        "description": "",
-        "language": "Lean",
-        "stars": 2081,
-        "forks": 382,
-        "created": "2026-12-29T06:10:22Z",
-        "topics": []
-      },
-      {
         "name": "canaone-ca/canada-one",
         "url": "https://github.com/canaone-ca/canada-one",
         "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
         "language": "JavaScript",
-        "stars": 1955,
+        "stars": 1954,
         "forks": 6,
         "created": "2026-12-24T10:10:00Z",
         "topics": [
@@ -164,8 +164,8 @@
         "url": "https://github.com/brocketdesign/cat-cursor",
         "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
         "language": "Swift",
-        "stars": 1720,
-        "forks": 306,
+        "stars": 1804,
+        "forks": 325,
         "created": "2026-12-25T02:53:11Z",
         "topics": [
           "cat",
@@ -176,22 +176,12 @@
         ]
       },
       {
-        "name": "cihataykas/talktofit-3d-exercises",
-        "url": "https://github.com/cihataykas/talktofit-3d-exercises",
-        "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
-        "language": "Python",
-        "stars": 1673,
-        "forks": 296,
-        "created": "2026-12-23T12:08:43Z",
-        "topics": []
-      },
-      {
         "name": "AgentlyLabs/OpenFactory",
         "url": "https://github.com/AgentlyLabs/OpenFactory",
         "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
         "language": "JavaScript",
-        "stars": 1280,
-        "forks": 170,
+        "stars": 1448,
+        "forks": 193,
         "created": "2026-12-24T15:28:49Z",
         "topics": [
           "agents-md",
@@ -202,11 +192,37 @@
         ]
       },
       {
+        "name": "AliSharjeell/BUADive",
+        "url": "https://github.com/AliSharjeell/BUADive",
+        "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+        "language": "Rust",
+        "stars": 1393,
+        "forks": 220,
+        "created": "2026-12-25T15:26:17Z",
+        "topics": [
+          "ai-agent",
+          "computer-use",
+          "computer-vision",
+          "desktop-automation",
+          "local-first"
+        ]
+      },
+      {
+        "name": "andrewtdiz/anime-pilot",
+        "url": "https://github.com/andrewtdiz/anime-pilot",
+        "description": "An anime character built from code in Clay Engine",
+        "language": "TypeScript",
+        "stars": 1325,
+        "forks": 145,
+        "created": "2026-12-26T03:51:49Z",
+        "topics": []
+      },
+      {
         "name": "adaptyteam/paywall-expert",
         "url": "https://github.com/adaptyteam/paywall-expert",
         "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
         "language": "Python",
-        "stars": 1274,
+        "stars": 1281,
         "forks": 77,
         "created": "2026-12-24T01:17:11Z",
         "topics": [
@@ -218,65 +234,49 @@
         ]
       },
       {
-        "name": "imetn/homelab-os",
-        "url": "https://github.com/imetn/homelab-os",
-        "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
-        "language": "Go",
-        "stars": 1222,
-        "forks": 128,
-        "created": "2026-12-23T07:48:23Z",
-        "topics": [
-          "homelab",
-          "mihomo",
-          "openwrt",
-          "router",
-          "self-hosted"
-        ]
-      },
-      {
-        "name": "andrewtdiz/anime-pilot",
-        "url": "https://github.com/andrewtdiz/anime-pilot",
-        "description": "An anime character built from code in Clay Engine",
+        "name": "EddizEge/nobody",
+        "url": "https://github.com/EddizEge/nobody",
+        "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
         "language": "TypeScript",
-        "stars": 1210,
-        "forks": 136,
-        "created": "2026-12-26T03:51:49Z",
-        "topics": []
+        "stars": 1215,
+        "forks": 203,
+        "created": "2026-12-27T20:51:38Z",
+        "topics": [
+          "claude",
+          "creative-coding",
+          "digital-human",
+          "hair-rendering",
+          "physics-simulation"
+        ]
       },
       {
-        "name": "AliSharjeell/BUADive",
-        "url": "https://github.com/AliSharjeell/BUADive",
-        "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
-        "language": "Rust",
-        "stars": 1203,
-        "forks": 183,
-        "created": "2026-12-25T15:26:17Z",
-        "topics": [
-          "ai-agent",
-          "computer-use",
-          "computer-vision",
-          "desktop-automation",
-          "local-first"
-        ]
+        "name": "WindySha/WinDroid",
+        "url": "https://github.com/WindySha/WinDroid",
+        "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+        "language": "C++",
+        "stars": 1214,
+        "forks": 74,
+        "created": "2026-12-28T08:46:30Z",
+        "topics": []
       },
       {
         "name": "Revealer-team/Terminus",
         "url": "https://github.com/Revealer-team/Terminus",
         "description": "",
         "language": "Objective-C",
-        "stars": 1155,
-        "forks": 394,
+        "stars": 1204,
+        "forks": 395,
         "created": "2026-12-25T23:54:20Z",
         "topics": []
       },
       {
-        "name": "Shadowolattract/Lossless-Scaling-Desktop",
-        "url": "https://github.com/Shadowolattract/Lossless-Scaling-Desktop",
+        "name": "Spynovastaple/Lossless-Scaling-Desktop",
+        "url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
         "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
         "language": "HTML",
-        "stars": 1154,
+        "stars": 1155,
         "forks": 0,
-        "created": "2026-12-30T10:58:23Z",
+        "created": "2026-12-30T18:40:25Z",
         "topics": [
           "lossless-scal-download",
           "lossless-scaling-3-dlss4-unl-2026",
@@ -289,50 +289,44 @@
         "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
         "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
         "language": "Python",
-        "stars": 1142,
-        "forks": 108,
+        "stars": 1152,
+        "forks": 109,
         "created": "2026-12-25T01:54:16Z",
         "topics": []
       },
       {
-        "name": "EddizEge/nobody",
-        "url": "https://github.com/EddizEge/nobody",
-        "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
-        "language": "TypeScript",
-        "stars": 1083,
-        "forks": 180,
-        "created": "2026-12-27T20:51:38Z",
+        "name": "colombo-77/Trapman",
+        "url": "https://github.com/colombo-77/Trapman",
+        "description": "Endless honeypot maze for AI attack agents",
+        "language": "JavaScript",
+        "stars": 1151,
+        "forks": 145,
+        "created": "2026-12-28T20:59:58Z",
         "topics": [
-          "claude",
-          "creative-coding",
-          "digital-human",
-          "hair-rendering",
-          "physics-simulation"
+          "ai-agents",
+          "ai-security",
+          "cyber-deception",
+          "cybersecurity",
+          "deception"
         ]
       },
       {
-        "name": "devzeroo/PacketTriage",
-        "url": "https://github.com/devzeroo/PacketTriage",
-        "description": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Runs entirely in your browser.",
-        "language": "JavaScript",
-        "stars": 1070,
-        "forks": 32,
-        "created": "2026-12-23T17:13:21Z",
-        "topics": [
-          "dfir",
-          "dfir-platform",
-          "dfir-tools",
-          "network-analysis",
-          "networking"
-        ]
+        "name": "kklemon/gpucc",
+        "url": "https://github.com/kklemon/gpucc",
+        "description": "An experimental fully GPU-based C compiler",
+        "language": "Cuda",
+        "stars": 1094,
+        "forks": 82,
+        "created": "2026-12-25T22:15:27Z",
+        "topics": []
       },
       {
         "name": "perfree/deskglaze",
         "url": "https://github.com/perfree/deskglaze",
         "description": "DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 | A customizable Dock and top bar for Windows 10/11, built with Rust and Win32.",
         "language": "Rust",
-        "stars": 989,
-        "forks": 90,
+        "stars": 1090,
+        "forks": 99,
         "created": "2026-12-24T02:22:39Z",
         "topics": [
           "app-launcher",
@@ -349,8 +343,8 @@
         "url": "https://github.com/walidboulanouar/freefall",
         "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "language": "Python",
-        "stars": 47461,
-        "forks": 7753,
+        "stars": 48103,
+        "forks": 7841,
         "created": "2026-12-15T00:03:35Z",
         "topics": [
           "ai-agent",
@@ -365,8 +359,8 @@
         "url": "https://github.com/wrong-nebula/sculta",
         "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
         "language": "Rust",
-        "stars": 42305,
-        "forks": 3245,
+        "stars": 42939,
+        "forks": 3298,
         "created": "2026-12-02T18:09:07Z",
         "topics": [
           "3d",
@@ -381,8 +375,8 @@
         "url": "https://github.com/anthropics/rattle",
         "description": "",
         "language": "Rust",
-        "stars": 34497,
-        "forks": 2988,
+        "stars": 34686,
+        "forks": 3009,
         "created": "2026-12-17T15:10:54Z",
         "topics": []
       },
@@ -391,8 +385,8 @@
         "url": "https://github.com/anomalyco/blood",
         "description": "A stupidly fast language for building anything.",
         "language": "C",
-        "stars": 26520,
-        "forks": 1261,
+        "stars": 31047,
+        "forks": 1550,
         "created": "2026-12-12T01:26:58Z",
         "topics": [
           "blood",
@@ -407,8 +401,8 @@
         "url": "https://github.com/the-shop/mitnc",
         "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
         "language": null,
-        "stars": 26254,
-        "forks": 758,
+        "stars": 26582,
+        "forks": 769,
         "created": "2026-12-19T13:24:49Z",
         "topics": []
       },
@@ -417,8 +411,8 @@
         "url": "https://github.com/tiann/iDroid",
         "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
         "language": "C++",
-        "stars": 23867,
-        "forks": 2624,
+        "stars": 24631,
+        "forks": 2681,
         "created": "2026-12-09T12:52:57Z",
         "topics": [
           "android",
@@ -433,8 +427,8 @@
         "url": "https://github.com/LewisOrton/tailremote",
         "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
         "language": "C",
-        "stars": 20361,
-        "forks": 1679,
+        "stars": 20766,
+        "forks": 1703,
         "created": "2026-12-02T11:33:28Z",
         "topics": [
           "hevc",
@@ -449,8 +443,8 @@
         "url": "https://github.com/fursonek/smooth",
         "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
         "language": "Rust",
-        "stars": 12854,
-        "forks": 1408,
+        "stars": 13948,
+        "forks": 1506,
         "created": "2026-12-24T22:29:12Z",
         "topics": []
       },
@@ -459,8 +453,8 @@
         "url": "https://github.com/jonathanmuller/NoModem",
         "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
         "language": "C",
-        "stars": 12403,
-        "forks": 1694,
+        "stars": 12520,
+        "forks": 1713,
         "created": "2026-12-17T08:51:46Z",
         "topics": []
       },
@@ -469,8 +463,8 @@
         "url": "https://github.com/HKUDS/Game-Anything",
         "description": "Game-Anything: Play Games. Learn Anything",
         "language": "JavaScript",
-        "stars": 10067,
-        "forks": 1004,
+        "stars": 10169,
+        "forks": 1020,
         "created": "2026-12-06T05:12:35Z",
         "topics": [
           "agentic-ai",
@@ -485,8 +479,8 @@
         "url": "https://github.com/saadkamal/opensky",
         "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
         "language": "JavaScript",
-        "stars": 9874,
-        "forks": 1484,
+        "stars": 10087,
+        "forks": 1526,
         "created": "2026-12-14T22:23:08Z",
         "topics": [
           "ai-agent",
@@ -501,8 +495,8 @@
         "url": "https://github.com/51bodila/all-uncensored-ai",
         "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
         "language": "Python",
-        "stars": 9778,
-        "forks": 1076,
+        "stars": 9951,
+        "forks": 1101,
         "created": "2026-12-10T16:25:28Z",
         "topics": [
           "abliterated",
@@ -517,18 +511,18 @@
         "url": "https://github.com/azakhary/humanoit",
         "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
         "language": "JavaScript",
-        "stars": 8992,
-        "forks": 1309,
+        "stars": 9211,
+        "forks": 1345,
         "created": "2026-12-15T16:09:30Z",
         "topics": []
       },
       {
         "name": "mxhm11cr/WSM",
         "url": "https://github.com/mxhm11cr/WSM",
-        "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+        "description": "Run Mac apps across Windows monitors or use Mac mode. Choose shared folders, clipboard and keyboard behavior. Generally stable with macOS Tahoe; macOS 27 is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
         "language": "C++",
-        "stars": 8948,
-        "forks": 599,
+        "stars": 9010,
+        "forks": 608,
         "created": "2026-12-02T08:36:55Z",
         "topics": []
       },
@@ -537,8 +531,8 @@
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
         "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
         "language": "JavaScript",
-        "stars": 8400,
-        "forks": 486,
+        "stars": 8918,
+        "forks": 514,
         "created": "2026-12-11T04:21:45Z",
         "topics": [
           "llama-cpp",
@@ -553,8 +547,8 @@
         "url": "https://github.com/yetone/alma",
         "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "language": "Go",
-        "stars": 8215,
-        "forks": 1311,
+        "stars": 8424,
+        "forks": 1365,
         "created": "2026-12-24T12:09:19Z",
         "topics": []
       },
@@ -563,8 +557,8 @@
         "url": "https://github.com/future-agi/omega",
         "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
         "language": "TypeScript",
-        "stars": 7972,
-        "forks": 175,
+        "stars": 8370,
+        "forks": 182,
         "created": "2026-12-10T07:24:56Z",
         "topics": [
           "agent-framework",
@@ -579,8 +573,8 @@
         "url": "https://github.com/doorlessai/explainer-video",
         "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
         "language": "HTML",
-        "stars": 7877,
-        "forks": 1266,
+        "stars": 8178,
+        "forks": 1307,
         "created": "2026-12-06T11:32:02Z",
         "topics": [
           "agent-skills",
@@ -595,8 +589,8 @@
         "url": "https://github.com/anomalyco/bloodshot",
         "description": "A code-first film studio written in Blood",
         "language": "C",
-        "stars": 7376,
-        "forks": 432,
+        "stars": 8158,
+        "forks": 498,
         "created": "2026-12-25T22:13:37Z",
         "topics": []
       },
@@ -605,8 +599,8 @@
         "url": "https://github.com/sai2fast/zword",
         "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
         "language": "Rust",
-        "stars": 7328,
-        "forks": 932,
+        "stars": 7427,
+        "forks": 948,
         "created": "2026-12-07T06:58:03Z",
         "topics": []
       },
@@ -615,8 +609,8 @@
         "url": "https://github.com/lymvista/DeskDive",
         "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
         "language": "Rust",
-        "stars": 7227,
-        "forks": 814,
+        "stars": 7424,
+        "forks": 835,
         "created": "2026-12-15T09:45:49Z",
         "topics": [
           "claude-code",
@@ -631,8 +625,8 @@
         "url": "https://github.com/21ar/open-ui",
         "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
         "language": "Python",
-        "stars": 6527,
-        "forks": 740,
+        "stars": 6838,
+        "forks": 759,
         "created": "2026-12-21T06:15:06Z",
         "topics": []
       },
@@ -641,8 +635,8 @@
         "url": "https://github.com/context-dot-dev/blood-browser",
         "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
         "language": "JavaScript",
-        "stars": 5281,
-        "forks": 404,
+        "stars": 5763,
+        "forks": 457,
         "created": "2026-12-25T22:36:33Z",
         "topics": [
           "automation",
@@ -657,8 +651,8 @@
         "url": "https://github.com/Bndrwe/bob",
         "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
         "language": "Python",
-        "stars": 5129,
-        "forks": 487,
+        "stars": 5376,
+        "forks": 515,
         "created": "2026-12-18T20:56:48Z",
         "topics": [
           "3d",
@@ -673,7 +667,7 @@
         "url": "https://github.com/mrnote-ai/MRNote",
         "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
         "language": "TypeScript",
-        "stars": 4897,
+        "stars": 4972,
         "forks": 281,
         "created": "2026-12-02T12:46:30Z",
         "topics": [
